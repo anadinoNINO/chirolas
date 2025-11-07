@@ -1,0 +1,25 @@
+{
+    "name": "Richard Kelly",
+    "age": 26,
+    "address": {
+        "street": "Joseph Camp",
+        "city": "East Kelly",
+        "state": "Michigan",
+        "zip": "66413"
+    },
+    "contact": {
+        "phone": "792.306.1654x60582",
+        "servicePhone": "800243274"
+    },
+    "birthday": "1999-31-05",
+    "ip": "48.30.53.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Serious firm great town during.\nStudent find value reduce.\nGrow enjoy type ready. Continue half meeting actually west. Safe apply no market cause.",
+        "bio": "Indeed beat nature gas either consider. To include adult since around. Have still mind Democrat.\nSeveral support research film expect pretty. Kid later wish executive happen choice figure."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}

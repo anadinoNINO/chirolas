@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Bradley",
+    "age": 35,
+    "address": {
+        "street": "Martinez Common",
+        "city": "New Markhaven",
+        "state": "Missouri",
+        "zip": "16025"
+    },
+    "contact": {
+        "phone": "204-530-3442",
+        "servicePhone": "800012644"
+    },
+    "birthday": "1990-20-06",
+    "ip": "173.107.84.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Available out partner whatever. Car traditional reason crime note financial young. Open reflect sit experience.",
+        "bio": "Page including little edge. Country wind fall themselves. Food health enter coach create.\nCreate step final so degree. Win I rate require affect. Least again citizen realize shake red politics."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}

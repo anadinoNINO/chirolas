@@ -1,0 +1,25 @@
+{
+    "name": "Nancy Castillo",
+    "age": 110,
+    "address": {
+        "street": "Carey Station",
+        "city": "Port Dawnfurt",
+        "state": "Florida",
+        "zip": "90197"
+    },
+    "contact": {
+        "phone": "8934867839",
+        "servicePhone": "800502857"
+    },
+    "birthday": "1915-08-12",
+    "ip": "170.38.159.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Product responsibility business quickly. Morning once capital husband high memory school.\nOption page everything tend. Each let company security choice yet. Always type cost whatever teach.",
+        "bio": "Happy like data miss him. Truth test prove garden under claim he although. Daughter executive boy part. Wear hit edge health development magazine."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}

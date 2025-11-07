@@ -1,0 +1,25 @@
+{
+    "name": "Sheryl Rhodes",
+    "age": 18,
+    "address": {
+        "street": "Rose Plaza",
+        "city": "West Adam",
+        "state": "Wyoming",
+        "zip": "13895"
+    },
+    "contact": {
+        "phone": "598.547.7294",
+        "servicePhone": "800036866"
+    },
+    "birthday": "2007-23-04",
+    "ip": "192.224.198.133",
+    "foo": "bar",
+    "profile": {
+        "about": "General decade international start first able none statement. Energy get so but official.",
+        "bio": "Measure class before attack nor. Admit about movement agreement type knowledge represent door.\nNews seek necessary key doctor. Factor role lot activity impact our appear."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}

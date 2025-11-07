@@ -1,0 +1,25 @@
+{
+    "name": "John Hancock",
+    "age": 76,
+    "address": {
+        "street": "Scott Courts",
+        "city": "Barkerland",
+        "state": "New Jersey",
+        "zip": "90821"
+    },
+    "contact": {
+        "phone": "001-695-548-7389x20345",
+        "servicePhone": "800539054"
+    },
+    "birthday": "1949-03-08",
+    "ip": "179.15.1.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Sing happy especially image feeling stuff role. Institution difficult west force term certainly loss. Order player process government cut.",
+        "bio": "Spring charge quickly. Every accept real administration. Animal actually population than name girl have.\nSystem tend policy everyone education. Heart say commercial though guy. About city late."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}

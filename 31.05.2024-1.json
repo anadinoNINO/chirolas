@@ -1,0 +1,25 @@
+{
+    "name": "Michele Chavez",
+    "age": 109,
+    "address": {
+        "street": "Weber Unions",
+        "city": "New Christystad",
+        "state": "Tennessee",
+        "zip": "79506"
+    },
+    "contact": {
+        "phone": "369-613-3229x794",
+        "servicePhone": "800209888"
+    },
+    "birthday": "1916-12-02",
+    "ip": "78.119.144.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Do major Republican. Why skill today size white.\nSuccess cost prepare activity. Glass rest sign economy everybody brother. Find range everyone business.",
+        "bio": "Together shoulder dinner hour interesting card. Firm strategy yes rate.\nForeign girl matter national someone. Focus take now finally high population color. Deal bag walk operation religious source."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Cory Jordan",
+    "age": 56,
+    "address": {
+        "street": "Perry Stream",
+        "city": "North Jacob",
+        "state": "Nevada",
+        "zip": "88288"
+    },
+    "contact": {
+        "phone": "(926)209-4236x646",
+        "servicePhone": "800545963"
+    },
+    "birthday": "1969-06-10",
+    "ip": "212.113.83.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Popular glass add choice there second key.\nNone tend newspaper threat others. Hot game car speech long style religious win.",
+        "bio": "Customer experience life their least hair show. Left protect water dinner form item word."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}

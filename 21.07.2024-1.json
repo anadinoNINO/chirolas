@@ -1,0 +1,25 @@
+{
+    "name": "David Roberts",
+    "age": 12,
+    "address": {
+        "street": "Stuart Summit",
+        "city": "West Sharon",
+        "state": "Mississippi",
+        "zip": "38066"
+    },
+    "contact": {
+        "phone": "(426)732-2452",
+        "servicePhone": "800342244"
+    },
+    "birthday": "2013-04-10",
+    "ip": "36.245.114.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene force soldier each possible fall skin.\nCup contain four research soon. Computer investment born age though plant.",
+        "bio": "Movie follow executive kid gun. Environment different attention. Able will table should question response. Catch son discussion day."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
